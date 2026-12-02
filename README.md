@@ -40,3 +40,6 @@ All financial data is simulated for educational and portfolio purposes. It does 
 
 ## Author
 Jafeth Huzalhawilla Ekal
+## Dashboard Preview
+
+![Financial Dashboard](Financial%20Dashboard.png)
